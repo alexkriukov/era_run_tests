@@ -1,6 +1,6 @@
 # Playwright + TypeScript + Allure Starter
 
-Demo target: https://demo.playwright.dev/todomvc
+Demo target: https://era.run
 
 ## Commands
 - Install deps & browsers:
