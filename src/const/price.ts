@@ -1,2 +1,2 @@
-export const priceStandart = 400
-export const pricePro = 830
+export const priceStandart = "400"
+export const pricePro = "830"

@@ -1,5 +1,6 @@
 import { Locator, type Page, test } from '@playwright/test'
 import { BasePage } from './BasePage'
+import { priceStandart, pricePro } from 'src/const/price'
 
 
 /**
@@ -72,8 +73,8 @@ export class PlatformPage extends BasePage {
       await this.pricingTableStandart.scrollIntoViewIfNeeded()
       await this.elementIsVisible(this.pricingTableStandart)
       await this.elementIsVisible(this.pricingTablePro)
-      await this.expectTextContains(this.standartPrice, '400')
-      await this.expectTextContains(this.proPrice, '830')
+      await this.expectTextContains(this.standartPrice, priceStandart)
+      await this.expectTextContains(this.proPrice, pricePro)
     })
   }
 }
